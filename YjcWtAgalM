@@ -1,0 +1,25 @@
+import random
+
+# Generate a list of 10 random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for i in range(10)]
+
+# Print out the list of random numbers
+print(random_numbers)
+
+# Sort the list in ascending order
+random_numbers.sort()
+
+# Print out the sorted list
+print(random_numbers)
+
+# Calculate the sum of all numbers in the list
+total = sum(random_numbers)
+
+# Print out the total sum
+print(total)
+
+# Check if the sum is an even number
+if total % 2 == 0:
+    print("The sum is an even number")
+else:
+    print("The sum is an odd number")
